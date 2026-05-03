@@ -1,0 +1,108 @@
+{
+  "written_at_utc": "2026-05-03T10:19:29.465198+00:00",
+  "phase": "phase1_cv_best_fold",
+  "config": {
+    "DATA_ROOT": "/hanqihui/pythonProject/Dataset",
+    "SEED": 42,
+    "HELD_OUT_TEST_SIZE": 0.2,
+    "INNER_ES_GROUP_TEST_SIZE": 0.15,
+    "INNER_ES_SPLIT_SEED": 1379,
+    "EPOCHS": 50,
+    "LEARNING_RATE": 0.001,
+    "k_folds": 5
+  },
+  "n_total": 502,
+  "n_train_pool": 401,
+  "n_test_holdout": 101,
+  "cv_best_fold": 3,
+  "cv_best_fold_val_accuracy": 1.0,
+  "cv_mean_val_accuracy": 0.975154,
+  "cv_std_val_accuracy": 0.022103,
+  "cv_per_fold": [
+    {
+      "fold": 1,
+      "val_accuracy": 0.938272,
+      "val_loss": 0.212014
+    },
+    {
+      "fold": 2,
+      "val_accuracy": 0.9625,
+      "val_loss": 0.253505
+    },
+    {
+      "fold": 3,
+      "val_accuracy": 1.0,
+      "val_loss": 0.016158
+    },
+    {
+      "fold": 4,
+      "val_accuracy": 0.9875,
+      "val_loss": 0.067741
+    },
+    {
+      "fold": 5,
+      "val_accuracy": 0.9875,
+      "val_loss": 0.057167
+    }
+  ],
+  "oof_confusion_matrix": [
+    [
+      88,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      119,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      65,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      119
+    ]
+  ],
+  "holdout_test_metrics": {
+    "weights_file": "best_cnn_model.pth",
+    "weights_path": "/hanqihui/pythonProject/best_cnn_model.pth",
+    "loss": 0.050047,
+    "accuracy": 0.980198,
+    "confusion_matrix": [
+      [
+        22,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        29,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        17,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        31
+      ]
+    ]
+  },
+  "artifacts_dir": "/hanqihui/pythonProject",
+  "phase1_only_run": true
+}

@@ -1,0 +1,62 @@
+{
+  "written_at_utc": "2026-05-03T10:11:11.230164+00:00",
+  "phase": "phase2_full_train_pool_then_holdout",
+  "config": {
+    "DATA_ROOT": "/hanqihui/pythonProject/Dataset",
+    "SEED": 42,
+    "HELD_OUT_TEST_SIZE": 0.2,
+    "INNER_ES_GROUP_TEST_SIZE": 0.15,
+    "INNER_ES_SPLIT_SEED": 1379,
+    "EPOCHS": 50,
+    "LEARNING_RATE": 0.001,
+    "k_folds": 5
+  },
+  "inner_split": {
+    "n_fit": 340,
+    "n_monitor": 61,
+    "INNER_ES_GROUP_TEST_SIZE": 0.15,
+    "INNER_ES_SPLIT_SEED": 1379
+  },
+  "inner_early_stop": {
+    "best_val_accuracy": 0.967213,
+    "best_val_loss": 0.133258,
+    "best_epoch_1based": 11,
+    "epochs_ran_inner": 21
+  },
+  "full_train": {
+    "n_samples": 401,
+    "epochs_trained": 11,
+    "weights_file": "best_cnn_model_fulltrain.pth"
+  },
+  "holdout_test_metrics": {
+    "loss": 0.066863,
+    "accuracy": 0.980198,
+    "confusion_matrix": [
+      [
+        22,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        29,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        17,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        31
+      ]
+    ]
+  },
+  "comparison_phase1_holdout_accuracy": 0.960396
+}

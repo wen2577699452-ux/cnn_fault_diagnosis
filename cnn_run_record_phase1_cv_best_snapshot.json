@@ -1,0 +1,57 @@
+{
+  "note": "手动快照：对应一次已完成的 cnn.py 运行（CV 选最佳折 + 独立测试），在加入全训练池重训前固化结果。",
+  "written_at_utc": "2026-05-03T10:05:10Z",
+  "phase": "phase1_cv_best_fold",
+  "device_note": "cuda（见 cnn_run.log）",
+  "data": {
+    "n_total": 502,
+    "n_train_pool": 401,
+    "n_test_holdout": 101,
+    "held_out_test_size": 0.2,
+    "seed": 42,
+    "split": "stratified_group_train_test"
+  },
+  "cv_stratified_group_kfold": {
+    "n_folds": 5,
+    "best_fold": 5,
+    "best_fold_val_accuracy": 1.0,
+    "mean_val_accuracy": 0.9702,
+    "std_val_accuracy": 0.023,
+    "per_fold": [
+      {"fold": 1, "val_accuracy": 0.938272, "val_loss": 0.288225},
+      {"fold": 2, "val_accuracy": 0.95, "val_loss": 0.242484},
+      {"fold": 3, "val_accuracy": 0.9875, "val_loss": 0.113027},
+      {"fold": 4, "val_accuracy": 0.975, "val_loss": 0.070419},
+      {"fold": 5, "val_accuracy": 1.0, "val_loss": 0.061293}
+    ]
+  },
+  "oof_confusion_matrix_rows_true": [
+    [88, 1, 0, 0],
+    [1, 118, 1, 0],
+    [0, 5, 65, 1],
+    [0, 0, 3, 118]
+  ],
+  "holdout_test_cv_best_weights": {
+    "checkpoint": "best_cnn_model.pth",
+    "test_loss": 0.1597,
+    "test_accuracy": 0.9505
+  },
+  "holdout_confusion_matrix_rows_true": [
+    [22, 0, 0, 0],
+    [0, 28, 2, 0],
+    [0, 1, 15, 2],
+    [0, 0, 0, 31]
+  ],
+  "artifacts": [
+    "cnn_run.log",
+    "cv_results.csv",
+    "cv_confusion_matrix.csv",
+    "confusion_matrix_test_holdout.csv",
+    "best_cnn_model_fold_1.pth",
+    "best_cnn_model_fold_2.pth",
+    "best_cnn_model_fold_3.pth",
+    "best_cnn_model_fold_4.pth",
+    "best_cnn_model_fold_5.pth",
+    "best_cnn_model.pth"
+  ]
+}

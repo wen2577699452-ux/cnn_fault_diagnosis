@@ -1,0 +1,197 @@
+当前设备: cuda
+数据根目录: /hanqihui/pythonProject/Dataset
+总样本数: 502
+分组留出：训练池样本数=401，独立测试集样本数=101 (test_size=0.2，按分组分层)
+
+============================================================
+第 1/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 320，验证样本数: 81
+Fold [1/5] Epoch [01/50] Train Loss: 1.0331, Train Acc: 58.75% | Val Loss: 0.6241, Val Acc: 81.48%
+Fold [1/5] Epoch [02/50] Train Loss: 0.5285, Train Acc: 80.31% | Val Loss: 0.5047, Val Acc: 83.95%
+Fold [1/5] Epoch [03/50] Train Loss: 0.3901, Train Acc: 85.31% | Val Loss: 0.3852, Val Acc: 85.19%
+Fold [1/5] Epoch [04/50] Train Loss: 0.3352, Train Acc: 89.69% | Val Loss: 0.3372, Val Acc: 85.19%
+Fold [1/5] Epoch [05/50] Train Loss: 0.2308, Train Acc: 92.50% | Val Loss: 0.2754, Val Acc: 90.12%
+Fold [1/5] Epoch [06/50] Train Loss: 0.2287, Train Acc: 93.75% | Val Loss: 0.3097, Val Acc: 83.95%
+Fold [1/5] Epoch [07/50] Train Loss: 0.1357, Train Acc: 95.94% | Val Loss: 0.2929, Val Acc: 86.42%
+Fold [1/5] Epoch [08/50] Train Loss: 0.1546, Train Acc: 94.69% | Val Loss: 0.3227, Val Acc: 85.19%
+Fold [1/5] Epoch [09/50] Train Loss: 0.1077, Train Acc: 97.50% | Val Loss: 0.3096, Val Acc: 88.89%
+Fold [1/5] Epoch [10/50] Train Loss: 0.0930, Train Acc: 96.56% | Val Loss: 0.2882, Val Acc: 93.83%
+Fold [1/5] Epoch [11/50] Train Loss: 0.1074, Train Acc: 96.25% | Val Loss: 0.1691, Val Acc: 91.36%
+Fold [1/5] Epoch [12/50] Train Loss: 0.0861, Train Acc: 96.56% | Val Loss: 0.3020, Val Acc: 87.65%
+Fold [1/5] Epoch [13/50] Train Loss: 0.0799, Train Acc: 96.56% | Val Loss: 0.2554, Val Acc: 90.12%
+Fold [1/5] Epoch [14/50] Train Loss: 0.0445, Train Acc: 98.75% | Val Loss: 0.2514, Val Acc: 88.89%
+Fold [1/5] Epoch [15/50] Train Loss: 0.0273, Train Acc: 99.06% | Val Loss: 0.2881, Val Acc: 92.59%
+Fold [1/5] Epoch [16/50] Train Loss: 0.0570, Train Acc: 98.12% | Val Loss: 0.3330, Val Acc: 90.12%
+Fold [1/5] Epoch [17/50] Train Loss: 0.0456, Train Acc: 98.75% | Val Loss: 0.3787, Val Acc: 86.42%
+Fold [1/5] Epoch [18/50] Train Loss: 0.0305, Train Acc: 99.38% | Val Loss: 0.2866, Val Acc: 87.65%
+Fold [1/5] Epoch [19/50] Train Loss: 0.0234, Train Acc: 99.06% | Val Loss: 0.2247, Val Acc: 93.83%
+Fold [1/5] Epoch [20/50] Train Loss: 0.0428, Train Acc: 98.44% | Val Loss: 0.3077, Val Acc: 87.65%
+验证集准确率连续 10 轮未提升，提前停止训练。
+
+第 1 折最佳验证集准确率: 93.83%
+第 1 折最佳验证集损失: 0.2882
+第 1 折权重已保存: best_cnn_model_fold_1.pth
+
+============================================================
+第 2/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [2/5] Epoch [01/50] Train Loss: 1.1125, Train Acc: 51.71% | Val Loss: 0.6976, Val Acc: 76.25%
+Fold [2/5] Epoch [02/50] Train Loss: 0.5819, Train Acc: 80.69% | Val Loss: 0.4997, Val Acc: 80.00%
+Fold [2/5] Epoch [03/50] Train Loss: 0.4201, Train Acc: 85.05% | Val Loss: 0.4520, Val Acc: 82.50%
+Fold [2/5] Epoch [04/50] Train Loss: 0.2847, Train Acc: 91.28% | Val Loss: 0.3714, Val Acc: 85.00%
+Fold [2/5] Epoch [05/50] Train Loss: 0.2750, Train Acc: 91.90% | Val Loss: 0.3548, Val Acc: 87.50%
+Fold [2/5] Epoch [06/50] Train Loss: 0.2030, Train Acc: 92.83% | Val Loss: 0.2913, Val Acc: 88.75%
+Fold [2/5] Epoch [07/50] Train Loss: 0.1567, Train Acc: 93.46% | Val Loss: 0.4300, Val Acc: 87.50%
+Fold [2/5] Epoch [08/50] Train Loss: 0.1187, Train Acc: 96.88% | Val Loss: 0.2789, Val Acc: 91.25%
+Fold [2/5] Epoch [09/50] Train Loss: 0.1123, Train Acc: 96.26% | Val Loss: 0.2778, Val Acc: 88.75%
+Fold [2/5] Epoch [10/50] Train Loss: 0.1153, Train Acc: 96.26% | Val Loss: 0.3658, Val Acc: 91.25%
+Fold [2/5] Epoch [11/50] Train Loss: 0.1065, Train Acc: 95.64% | Val Loss: 0.3421, Val Acc: 87.50%
+Fold [2/5] Epoch [12/50] Train Loss: 0.1020, Train Acc: 95.95% | Val Loss: 0.3511, Val Acc: 90.00%
+Fold [2/5] Epoch [13/50] Train Loss: 0.0882, Train Acc: 96.26% | Val Loss: 0.3837, Val Acc: 92.50%
+Fold [2/5] Epoch [14/50] Train Loss: 0.0523, Train Acc: 98.44% | Val Loss: 0.2425, Val Acc: 95.00%
+Fold [2/5] Epoch [15/50] Train Loss: 0.0322, Train Acc: 99.07% | Val Loss: 0.3240, Val Acc: 93.75%
+Fold [2/5] Epoch [16/50] Train Loss: 0.0410, Train Acc: 98.75% | Val Loss: 0.2212, Val Acc: 93.75%
+Fold [2/5] Epoch [17/50] Train Loss: 0.0406, Train Acc: 97.82% | Val Loss: 0.3460, Val Acc: 92.50%
+Fold [2/5] Epoch [18/50] Train Loss: 0.0268, Train Acc: 99.07% | Val Loss: 0.3496, Val Acc: 95.00%
+Fold [2/5] Epoch [19/50] Train Loss: 0.0412, Train Acc: 98.75% | Val Loss: 0.2132, Val Acc: 93.75%
+Fold [2/5] Epoch [20/50] Train Loss: 0.0211, Train Acc: 99.69% | Val Loss: 0.2710, Val Acc: 95.00%
+Fold [2/5] Epoch [21/50] Train Loss: 0.0178, Train Acc: 99.07% | Val Loss: 0.3855, Val Acc: 93.75%
+Fold [2/5] Epoch [22/50] Train Loss: 0.0276, Train Acc: 98.75% | Val Loss: 0.3753, Val Acc: 93.75%
+Fold [2/5] Epoch [23/50] Train Loss: 0.0232, Train Acc: 98.13% | Val Loss: 0.3458, Val Acc: 93.75%
+Fold [2/5] Epoch [24/50] Train Loss: 0.0312, Train Acc: 98.75% | Val Loss: 0.2824, Val Acc: 95.00%
+验证集准确率连续 10 轮未提升，提前停止训练。
+
+第 2 折最佳验证集准确率: 95.00%
+第 2 折最佳验证集损失: 0.2425
+第 2 折权重已保存: best_cnn_model_fold_2.pth
+
+============================================================
+第 3/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [3/5] Epoch [01/50] Train Loss: 1.0783, Train Acc: 52.65% | Val Loss: 0.5176, Val Acc: 85.00%
+Fold [3/5] Epoch [02/50] Train Loss: 0.6696, Train Acc: 75.39% | Val Loss: 0.4107, Val Acc: 86.25%
+Fold [3/5] Epoch [03/50] Train Loss: 0.5171, Train Acc: 81.00% | Val Loss: 0.3475, Val Acc: 87.50%
+Fold [3/5] Epoch [04/50] Train Loss: 0.3912, Train Acc: 86.29% | Val Loss: 0.1851, Val Acc: 95.00%
+Fold [3/5] Epoch [05/50] Train Loss: 0.3241, Train Acc: 89.41% | Val Loss: 0.1487, Val Acc: 95.00%
+Fold [3/5] Epoch [06/50] Train Loss: 0.3115, Train Acc: 88.47% | Val Loss: 0.1130, Val Acc: 98.75%
+Fold [3/5] Epoch [07/50] Train Loss: 0.1886, Train Acc: 93.77% | Val Loss: 0.0798, Val Acc: 97.50%
+Fold [3/5] Epoch [08/50] Train Loss: 0.1632, Train Acc: 95.33% | Val Loss: 0.0632, Val Acc: 98.75%
+Fold [3/5] Epoch [09/50] Train Loss: 0.1454, Train Acc: 94.08% | Val Loss: 0.0900, Val Acc: 96.25%
+Fold [3/5] Epoch [10/50] Train Loss: 0.1541, Train Acc: 94.70% | Val Loss: 0.0666, Val Acc: 98.75%
+Fold [3/5] Epoch [11/50] Train Loss: 0.1309, Train Acc: 95.33% | Val Loss: 0.0534, Val Acc: 97.50%
+Fold [3/5] Epoch [12/50] Train Loss: 0.1129, Train Acc: 95.95% | Val Loss: 0.0534, Val Acc: 97.50%
+Fold [3/5] Epoch [13/50] Train Loss: 0.1201, Train Acc: 95.33% | Val Loss: 0.0501, Val Acc: 97.50%
+Fold [3/5] Epoch [14/50] Train Loss: 0.1071, Train Acc: 94.70% | Val Loss: 0.0563, Val Acc: 97.50%
+Fold [3/5] Epoch [15/50] Train Loss: 0.0860, Train Acc: 96.88% | Val Loss: 0.1139, Val Acc: 96.25%
+Fold [3/5] Epoch [16/50] Train Loss: 0.1509, Train Acc: 94.08% | Val Loss: 0.0353, Val Acc: 98.75%
+验证集准确率连续 10 轮未提升，提前停止训练。
+
+第 3 折最佳验证集准确率: 98.75%
+第 3 折最佳验证集损失: 0.1130
+第 3 折权重已保存: best_cnn_model_fold_3.pth
+
+============================================================
+第 4/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [4/5] Epoch [01/50] Train Loss: 1.0768, Train Acc: 53.27% | Val Loss: 0.4452, Val Acc: 88.75%
+Fold [4/5] Epoch [02/50] Train Loss: 0.5986, Train Acc: 78.82% | Val Loss: 0.3444, Val Acc: 90.00%
+Fold [4/5] Epoch [03/50] Train Loss: 0.4378, Train Acc: 84.74% | Val Loss: 0.2975, Val Acc: 95.00%
+Fold [4/5] Epoch [04/50] Train Loss: 0.3607, Train Acc: 85.05% | Val Loss: 0.2904, Val Acc: 95.00%
+Fold [4/5] Epoch [05/50] Train Loss: 0.3352, Train Acc: 86.92% | Val Loss: 0.1747, Val Acc: 95.00%
+Fold [4/5] Epoch [06/50] Train Loss: 0.2094, Train Acc: 92.21% | Val Loss: 0.1499, Val Acc: 93.75%
+Fold [4/5] Epoch [07/50] Train Loss: 0.1691, Train Acc: 94.70% | Val Loss: 0.1828, Val Acc: 93.75%
+Fold [4/5] Epoch [08/50] Train Loss: 0.1375, Train Acc: 96.57% | Val Loss: 0.1069, Val Acc: 96.25%
+Fold [4/5] Epoch [09/50] Train Loss: 0.1273, Train Acc: 95.95% | Val Loss: 0.1233, Val Acc: 96.25%
+Fold [4/5] Epoch [10/50] Train Loss: 0.1015, Train Acc: 97.20% | Val Loss: 0.1744, Val Acc: 95.00%
+Fold [4/5] Epoch [11/50] Train Loss: 0.0894, Train Acc: 96.57% | Val Loss: 0.2517, Val Acc: 90.00%
+Fold [4/5] Epoch [12/50] Train Loss: 0.1161, Train Acc: 95.33% | Val Loss: 0.1408, Val Acc: 95.00%
+Fold [4/5] Epoch [13/50] Train Loss: 0.0858, Train Acc: 96.57% | Val Loss: 0.0704, Val Acc: 97.50%
+Fold [4/5] Epoch [14/50] Train Loss: 0.0767, Train Acc: 97.20% | Val Loss: 0.0710, Val Acc: 96.25%
+Fold [4/5] Epoch [15/50] Train Loss: 0.0632, Train Acc: 97.82% | Val Loss: 0.1750, Val Acc: 95.00%
+Fold [4/5] Epoch [16/50] Train Loss: 0.0368, Train Acc: 99.07% | Val Loss: 0.0823, Val Acc: 97.50%
+Fold [4/5] Epoch [17/50] Train Loss: 0.0389, Train Acc: 98.75% | Val Loss: 0.1191, Val Acc: 97.50%
+Fold [4/5] Epoch [18/50] Train Loss: 0.0591, Train Acc: 97.82% | Val Loss: 0.1403, Val Acc: 95.00%
+Fold [4/5] Epoch [19/50] Train Loss: 0.0277, Train Acc: 99.69% | Val Loss: 0.1110, Val Acc: 96.25%
+Fold [4/5] Epoch [20/50] Train Loss: 0.0200, Train Acc: 99.69% | Val Loss: 0.1265, Val Acc: 96.25%
+Fold [4/5] Epoch [21/50] Train Loss: 0.0209, Train Acc: 98.75% | Val Loss: 0.0780, Val Acc: 97.50%
+Fold [4/5] Epoch [22/50] Train Loss: 0.0106, Train Acc: 100.00% | Val Loss: 0.1017, Val Acc: 97.50%
+Fold [4/5] Epoch [23/50] Train Loss: 0.0122, Train Acc: 99.69% | Val Loss: 0.0924, Val Acc: 97.50%
+验证集准确率连续 10 轮未提升，提前停止训练。
+
+第 4 折最佳验证集准确率: 97.50%
+第 4 折最佳验证集损失: 0.0704
+第 4 折权重已保存: best_cnn_model_fold_4.pth
+
+============================================================
+第 5/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [5/5] Epoch [01/50] Train Loss: 1.1151, Train Acc: 47.66% | Val Loss: 0.4624, Val Acc: 87.50%
+Fold [5/5] Epoch [02/50] Train Loss: 0.6689, Train Acc: 73.83% | Val Loss: 0.3923, Val Acc: 88.75%
+Fold [5/5] Epoch [03/50] Train Loss: 0.4913, Train Acc: 82.87% | Val Loss: 0.2706, Val Acc: 90.00%
+Fold [5/5] Epoch [04/50] Train Loss: 0.4593, Train Acc: 84.42% | Val Loss: 0.2366, Val Acc: 95.00%
+Fold [5/5] Epoch [05/50] Train Loss: 0.3822, Train Acc: 85.05% | Val Loss: 0.1467, Val Acc: 96.25%
+Fold [5/5] Epoch [06/50] Train Loss: 0.2484, Train Acc: 91.90% | Val Loss: 0.1389, Val Acc: 95.00%
+Fold [5/5] Epoch [07/50] Train Loss: 0.2309, Train Acc: 91.59% | Val Loss: 0.1091, Val Acc: 96.25%
+Fold [5/5] Epoch [08/50] Train Loss: 0.2057, Train Acc: 93.77% | Val Loss: 0.0613, Val Acc: 100.00%
+Fold [5/5] Epoch [09/50] Train Loss: 0.1471, Train Acc: 94.70% | Val Loss: 0.0678, Val Acc: 96.25%
+Fold [5/5] Epoch [10/50] Train Loss: 0.1163, Train Acc: 96.26% | Val Loss: 0.0540, Val Acc: 98.75%
+Fold [5/5] Epoch [11/50] Train Loss: 0.1034, Train Acc: 96.57% | Val Loss: 0.0376, Val Acc: 100.00%
+Fold [5/5] Epoch [12/50] Train Loss: 0.1738, Train Acc: 93.46% | Val Loss: 0.0790, Val Acc: 96.25%
+Fold [5/5] Epoch [13/50] Train Loss: 0.1262, Train Acc: 94.39% | Val Loss: 0.0335, Val Acc: 100.00%
+Fold [5/5] Epoch [14/50] Train Loss: 0.0892, Train Acc: 97.51% | Val Loss: 0.0595, Val Acc: 97.50%
+Fold [5/5] Epoch [15/50] Train Loss: 0.0543, Train Acc: 98.75% | Val Loss: 0.0239, Val Acc: 98.75%
+Fold [5/5] Epoch [16/50] Train Loss: 0.0513, Train Acc: 98.44% | Val Loss: 0.0150, Val Acc: 100.00%
+Fold [5/5] Epoch [17/50] Train Loss: 0.0859, Train Acc: 97.51% | Val Loss: 0.0391, Val Acc: 98.75%
+Fold [5/5] Epoch [18/50] Train Loss: 0.0544, Train Acc: 97.82% | Val Loss: 0.1042, Val Acc: 96.25%
+验证集准确率连续 10 轮未提升，提前停止训练。
+
+第 5 折最佳验证集准确率: 100.00%
+第 5 折最佳验证集损失: 0.0613
+第 5 折权重已保存: best_cnn_model_fold_5.pth
+
+CV 中选定的最佳折: 第 5 折（验证准确率 100.00%），已写入 best_cnn_model.pth（与后续 load 一致）
+
+============================================================
+训练池上 5 折 StratifiedGroupKFold 汇总
+============================================================
+第 1 折验证集准确率: 93.83%
+第 2 折验证集准确率: 95.00%
+第 3 折验证集准确率: 98.75%
+第 4 折验证集准确率: 97.50%
+第 5 折验证集准确率: 100.00%
+
+平均验证集准确率: 97.02% ± 2.30%
+平均验证集损失: 0.1551 ± 0.0928
+
+训练池 5 折 OOF 汇总混淆矩阵（验证折预测拼接）
+行表示真实类别，列表示预测类别
+
+真实\预测     尖端放电      沿面放电      匝间放电      悬浮放电      
+尖端放电      88        1         0         0         
+沿面放电      1         118       1         0         
+匝间放电      0         5         65        1         
+悬浮放电      0         0         3         118       
+
+已保存: cv_confusion_matrix.csv, cv_results.csv
+
+============================================================
+独立测试集评估（权重来自 CV 最佳折，见 best_cnn_model.pth）
+============================================================
+
+独立测试集 Loss: 0.1597
+独立测试集 Accuracy: 95.05%
+
+独立测试集混淆矩阵
+行表示真实类别，列表示预测类别
+
+真实\预测     尖端放电      沿面放电      匝间放电      悬浮放电      
+尖端放电      22        0         0         0         
+沿面放电      0         28        2         0         
+匝间放电      0         1         15        2         
+悬浮放电      0         0         0         31        
+已保存: confusion_matrix_test_holdout.csv

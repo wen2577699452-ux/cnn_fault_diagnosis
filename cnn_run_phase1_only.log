@@ -1,0 +1,385 @@
+当前设备: cuda
+数据根目录: /hanqihui/pythonProject/Dataset
+总样本数: 502
+分组留出：训练池样本数=401，独立测试集样本数=101 (test_size=0.2，按分组分层)
+
+============================================================
+第 1/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 320，验证样本数: 81
+Fold [1/5] Epoch [01/50] Train Loss: 1.0329, Train Acc: 59.06% | Val Loss: 0.6331, Val Acc: 81.48%
+Fold [1/5] Epoch [02/50] Train Loss: 0.5244, Train Acc: 81.88% | Val Loss: 0.5076, Val Acc: 83.95%
+Fold [1/5] Epoch [03/50] Train Loss: 0.3970, Train Acc: 85.31% | Val Loss: 0.3737, Val Acc: 86.42%
+Fold [1/5] Epoch [04/50] Train Loss: 0.3510, Train Acc: 88.44% | Val Loss: 0.3428, Val Acc: 88.89%
+Fold [1/5] Epoch [05/50] Train Loss: 0.2474, Train Acc: 91.56% | Val Loss: 0.3137, Val Acc: 88.89%
+Fold [1/5] Epoch [06/50] Train Loss: 0.2825, Train Acc: 90.31% | Val Loss: 0.3634, Val Acc: 83.95%
+Fold [1/5] Epoch [07/50] Train Loss: 0.1853, Train Acc: 93.12% | Val Loss: 0.3310, Val Acc: 86.42%
+Fold [1/5] Epoch [08/50] Train Loss: 0.1743, Train Acc: 94.06% | Val Loss: 0.3179, Val Acc: 86.42%
+Fold [1/5] Epoch [09/50] Train Loss: 0.1171, Train Acc: 96.25% | Val Loss: 0.4156, Val Acc: 90.12%
+Fold [1/5] Epoch [10/50] Train Loss: 0.1559, Train Acc: 94.69% | Val Loss: 0.2410, Val Acc: 91.36%
+Fold [1/5] Epoch [11/50] Train Loss: 0.0969, Train Acc: 97.19% | Val Loss: 0.2258, Val Acc: 91.36%
+Fold [1/5] Epoch [12/50] Train Loss: 0.0623, Train Acc: 98.12% | Val Loss: 0.2599, Val Acc: 91.36%
+Fold [1/5] Epoch [13/50] Train Loss: 0.0595, Train Acc: 98.12% | Val Loss: 0.2120, Val Acc: 93.83%
+Fold [1/5] Epoch [14/50] Train Loss: 0.0424, Train Acc: 98.44% | Val Loss: 0.2912, Val Acc: 86.42%
+Fold [1/5] Epoch [15/50] Train Loss: 0.0357, Train Acc: 98.44% | Val Loss: 0.2943, Val Acc: 92.59%
+Fold [1/5] Epoch [16/50] Train Loss: 0.0519, Train Acc: 97.50% | Val Loss: 0.3235, Val Acc: 90.12%
+Fold [1/5] Epoch [17/50] Train Loss: 0.0436, Train Acc: 97.81% | Val Loss: 0.3731, Val Acc: 88.89%
+Fold [1/5] Epoch [18/50] Train Loss: 0.0353, Train Acc: 99.06% | Val Loss: 0.3714, Val Acc: 86.42%
+Fold [1/5] Epoch [19/50] Train Loss: 0.0254, Train Acc: 99.06% | Val Loss: 0.2695, Val Acc: 90.12%
+Fold [1/5] Epoch [20/50] Train Loss: 0.0555, Train Acc: 98.12% | Val Loss: 0.2707, Val Acc: 88.89%
+Fold [1/5] Epoch [21/50] Train Loss: 0.0441, Train Acc: 97.50% | Val Loss: 0.2743, Val Acc: 90.12%
+Fold [1/5] Epoch [22/50] Train Loss: 0.0269, Train Acc: 99.69% | Val Loss: 0.2866, Val Acc: 87.65%
+Fold [1/5] Epoch [23/50] Train Loss: 0.0182, Train Acc: 99.38% | Val Loss: 0.2308, Val Acc: 92.59%
+Fold [1/5]：验证集准确率连续 10 轮未提升，提前停止。
+
+第 1 折最佳验证集准确率: 93.83%
+第 1 折最佳验证集损失: 0.2120
+第 1 折权重已保存: /hanqihui/pythonProject/best_cnn_model_fold_1.pth
+
+============================================================
+第 2/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [2/5] Epoch [01/50] Train Loss: 1.0660, Train Acc: 52.02% | Val Loss: 0.6686, Val Acc: 73.75%
+Fold [2/5] Epoch [02/50] Train Loss: 0.5474, Train Acc: 81.00% | Val Loss: 0.5032, Val Acc: 80.00%
+Fold [2/5] Epoch [03/50] Train Loss: 0.3487, Train Acc: 87.23% | Val Loss: 0.4468, Val Acc: 85.00%
+Fold [2/5] Epoch [04/50] Train Loss: 0.2552, Train Acc: 90.65% | Val Loss: 0.3309, Val Acc: 86.25%
+Fold [2/5] Epoch [05/50] Train Loss: 0.2538, Train Acc: 90.65% | Val Loss: 0.4038, Val Acc: 86.25%
+Fold [2/5] Epoch [06/50] Train Loss: 0.2746, Train Acc: 90.65% | Val Loss: 0.3045, Val Acc: 86.25%
+Fold [2/5] Epoch [07/50] Train Loss: 0.2333, Train Acc: 93.15% | Val Loss: 0.3537, Val Acc: 88.75%
+Fold [2/5] Epoch [08/50] Train Loss: 0.1253, Train Acc: 95.64% | Val Loss: 0.2668, Val Acc: 92.50%
+Fold [2/5] Epoch [09/50] Train Loss: 0.0952, Train Acc: 96.88% | Val Loss: 0.3511, Val Acc: 91.25%
+Fold [2/5] Epoch [10/50] Train Loss: 0.1148, Train Acc: 96.26% | Val Loss: 0.3116, Val Acc: 92.50%
+Fold [2/5] Epoch [11/50] Train Loss: 0.0741, Train Acc: 97.82% | Val Loss: 0.3296, Val Acc: 88.75%
+Fold [2/5] Epoch [12/50] Train Loss: 0.0672, Train Acc: 98.13% | Val Loss: 0.2610, Val Acc: 92.50%
+Fold [2/5] Epoch [13/50] Train Loss: 0.0520, Train Acc: 98.44% | Val Loss: 0.2462, Val Acc: 92.50%
+Fold [2/5] Epoch [14/50] Train Loss: 0.0959, Train Acc: 95.02% | Val Loss: 0.4178, Val Acc: 90.00%
+Fold [2/5] Epoch [15/50] Train Loss: 0.1200, Train Acc: 95.33% | Val Loss: 0.2996, Val Acc: 93.75%
+Fold [2/5] Epoch [16/50] Train Loss: 0.0683, Train Acc: 98.13% | Val Loss: 0.2039, Val Acc: 95.00%
+Fold [2/5] Epoch [17/50] Train Loss: 0.0633, Train Acc: 97.51% | Val Loss: 0.3416, Val Acc: 92.50%
+Fold [2/5] Epoch [18/50] Train Loss: 0.0554, Train Acc: 97.20% | Val Loss: 0.2472, Val Acc: 93.75%
+Fold [2/5] Epoch [19/50] Train Loss: 0.0362, Train Acc: 99.07% | Val Loss: 0.1847, Val Acc: 95.00%
+Fold [2/5] Epoch [20/50] Train Loss: 0.0301, Train Acc: 98.75% | Val Loss: 0.3571, Val Acc: 93.75%
+Fold [2/5] Epoch [21/50] Train Loss: 0.0369, Train Acc: 98.75% | Val Loss: 0.2716, Val Acc: 95.00%
+Fold [2/5] Epoch [22/50] Train Loss: 0.0166, Train Acc: 99.69% | Val Loss: 0.2635, Val Acc: 95.00%
+Fold [2/5] Epoch [23/50] Train Loss: 0.0301, Train Acc: 98.75% | Val Loss: 0.2113, Val Acc: 95.00%
+Fold [2/5] Epoch [24/50] Train Loss: 0.0192, Train Acc: 99.38% | Val Loss: 0.3860, Val Acc: 93.75%
+Fold [2/5] Epoch [25/50] Train Loss: 0.0172, Train Acc: 99.38% | Val Loss: 0.2535, Val Acc: 96.25%
+Fold [2/5] Epoch [26/50] Train Loss: 0.0214, Train Acc: 98.75% | Val Loss: 0.2751, Val Acc: 93.75%
+Fold [2/5] Epoch [27/50] Train Loss: 0.0244, Train Acc: 99.38% | Val Loss: 0.4254, Val Acc: 95.00%
+Fold [2/5] Epoch [28/50] Train Loss: 0.0915, Train Acc: 97.20% | Val Loss: 0.3065, Val Acc: 95.00%
+Fold [2/5] Epoch [29/50] Train Loss: 0.0354, Train Acc: 98.13% | Val Loss: 0.3779, Val Acc: 93.75%
+Fold [2/5] Epoch [30/50] Train Loss: 0.0185, Train Acc: 99.07% | Val Loss: 0.4070, Val Acc: 93.75%
+Fold [2/5] Epoch [31/50] Train Loss: 0.0080, Train Acc: 100.00% | Val Loss: 0.4131, Val Acc: 93.75%
+Fold [2/5] Epoch [32/50] Train Loss: 0.0086, Train Acc: 100.00% | Val Loss: 0.4407, Val Acc: 92.50%
+Fold [2/5] Epoch [33/50] Train Loss: 0.0269, Train Acc: 99.07% | Val Loss: 0.5260, Val Acc: 92.50%
+Fold [2/5] Epoch [34/50] Train Loss: 0.0159, Train Acc: 99.38% | Val Loss: 0.5189, Val Acc: 92.50%
+Fold [2/5] Epoch [35/50] Train Loss: 0.0211, Train Acc: 98.75% | Val Loss: 0.4597, Val Acc: 93.75%
+Fold [2/5]：验证集准确率连续 10 轮未提升，提前停止。
+
+第 2 折最佳验证集准确率: 96.25%
+第 2 折最佳验证集损失: 0.2535
+第 2 折权重已保存: /hanqihui/pythonProject/best_cnn_model_fold_2.pth
+
+============================================================
+第 3/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [3/5] Epoch [01/50] Train Loss: 1.0644, Train Acc: 53.89% | Val Loss: 0.6663, Val Acc: 71.25%
+Fold [3/5] Epoch [02/50] Train Loss: 0.6568, Train Acc: 72.59% | Val Loss: 0.4461, Val Acc: 88.75%
+Fold [3/5] Epoch [03/50] Train Loss: 0.4869, Train Acc: 84.11% | Val Loss: 0.2690, Val Acc: 88.75%
+Fold [3/5] Epoch [04/50] Train Loss: 0.3729, Train Acc: 89.10% | Val Loss: 0.2055, Val Acc: 92.50%
+Fold [3/5] Epoch [05/50] Train Loss: 0.3176, Train Acc: 89.41% | Val Loss: 0.1444, Val Acc: 96.25%
+Fold [3/5] Epoch [06/50] Train Loss: 0.2493, Train Acc: 92.83% | Val Loss: 0.1413, Val Acc: 95.00%
+Fold [3/5] Epoch [07/50] Train Loss: 0.1979, Train Acc: 94.39% | Val Loss: 0.1025, Val Acc: 96.25%
+Fold [3/5] Epoch [08/50] Train Loss: 0.1801, Train Acc: 93.46% | Val Loss: 0.0618, Val Acc: 98.75%
+Fold [3/5] Epoch [09/50] Train Loss: 0.1374, Train Acc: 94.08% | Val Loss: 0.1934, Val Acc: 92.50%
+Fold [3/5] Epoch [10/50] Train Loss: 0.1727, Train Acc: 94.39% | Val Loss: 0.0371, Val Acc: 98.75%
+Fold [3/5] Epoch [11/50] Train Loss: 0.1149, Train Acc: 95.64% | Val Loss: 0.0509, Val Acc: 98.75%
+Fold [3/5] Epoch [12/50] Train Loss: 0.0575, Train Acc: 97.82% | Val Loss: 0.0253, Val Acc: 98.75%
+Fold [3/5] Epoch [13/50] Train Loss: 0.0822, Train Acc: 96.88% | Val Loss: 0.0250, Val Acc: 98.75%
+Fold [3/5] Epoch [14/50] Train Loss: 0.0855, Train Acc: 96.26% | Val Loss: 0.0642, Val Acc: 97.50%
+Fold [3/5] Epoch [15/50] Train Loss: 0.0901, Train Acc: 96.88% | Val Loss: 0.0235, Val Acc: 98.75%
+Fold [3/5] Epoch [16/50] Train Loss: 0.0423, Train Acc: 99.07% | Val Loss: 0.0295, Val Acc: 97.50%
+Fold [3/5] Epoch [17/50] Train Loss: 0.0993, Train Acc: 97.51% | Val Loss: 0.0162, Val Acc: 100.00%
+Fold [3/5] Epoch [18/50] Train Loss: 0.0433, Train Acc: 98.44% | Val Loss: 0.0461, Val Acc: 98.75%
+Fold [3/5] Epoch [19/50] Train Loss: 0.0518, Train Acc: 98.13% | Val Loss: 0.0565, Val Acc: 97.50%
+Fold [3/5] Epoch [20/50] Train Loss: 0.0524, Train Acc: 98.44% | Val Loss: 0.0138, Val Acc: 98.75%
+Fold [3/5] Epoch [21/50] Train Loss: 0.0228, Train Acc: 99.07% | Val Loss: 0.0247, Val Acc: 98.75%
+Fold [3/5] Epoch [22/50] Train Loss: 0.0196, Train Acc: 99.69% | Val Loss: 0.0252, Val Acc: 98.75%
+Fold [3/5] Epoch [23/50] Train Loss: 0.0087, Train Acc: 100.00% | Val Loss: 0.0089, Val Acc: 100.00%
+Fold [3/5] Epoch [24/50] Train Loss: 0.0298, Train Acc: 98.75% | Val Loss: 0.1322, Val Acc: 96.25%
+Fold [3/5] Epoch [25/50] Train Loss: 0.0346, Train Acc: 98.13% | Val Loss: 0.0336, Val Acc: 98.75%
+Fold [3/5] Epoch [26/50] Train Loss: 0.0265, Train Acc: 99.38% | Val Loss: 0.0435, Val Acc: 97.50%
+Fold [3/5] Epoch [27/50] Train Loss: 0.0173, Train Acc: 99.07% | Val Loss: 0.0201, Val Acc: 98.75%
+Fold [3/5]：验证集准确率连续 10 轮未提升，提前停止。
+
+第 3 折最佳验证集准确率: 100.00%
+第 3 折最佳验证集损失: 0.0162
+第 3 折权重已保存: /hanqihui/pythonProject/best_cnn_model_fold_3.pth
+
+============================================================
+第 4/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [4/5] Epoch [01/50] Train Loss: 1.0841, Train Acc: 51.40% | Val Loss: 0.5542, Val Acc: 77.50%
+Fold [4/5] Epoch [02/50] Train Loss: 0.5887, Train Acc: 80.06% | Val Loss: 0.4349, Val Acc: 91.25%
+Fold [4/5] Epoch [03/50] Train Loss: 0.4145, Train Acc: 84.11% | Val Loss: 0.3962, Val Acc: 83.75%
+Fold [4/5] Epoch [04/50] Train Loss: 0.3871, Train Acc: 87.54% | Val Loss: 0.2765, Val Acc: 92.50%
+Fold [4/5] Epoch [05/50] Train Loss: 0.2534, Train Acc: 89.72% | Val Loss: 0.1918, Val Acc: 92.50%
+Fold [4/5] Epoch [06/50] Train Loss: 0.2238, Train Acc: 91.90% | Val Loss: 0.1838, Val Acc: 95.00%
+Fold [4/5] Epoch [07/50] Train Loss: 0.2015, Train Acc: 93.15% | Val Loss: 0.1862, Val Acc: 93.75%
+Fold [4/5] Epoch [08/50] Train Loss: 0.1480, Train Acc: 95.02% | Val Loss: 0.2137, Val Acc: 93.75%
+Fold [4/5] Epoch [09/50] Train Loss: 0.1596, Train Acc: 93.77% | Val Loss: 0.0746, Val Acc: 97.50%
+Fold [4/5] Epoch [10/50] Train Loss: 0.0913, Train Acc: 96.57% | Val Loss: 0.0753, Val Acc: 97.50%
+Fold [4/5] Epoch [11/50] Train Loss: 0.0950, Train Acc: 95.33% | Val Loss: 0.1900, Val Acc: 95.00%
+Fold [4/5] Epoch [12/50] Train Loss: 0.0683, Train Acc: 97.51% | Val Loss: 0.0636, Val Acc: 97.50%
+Fold [4/5] Epoch [13/50] Train Loss: 0.0664, Train Acc: 97.82% | Val Loss: 0.0677, Val Acc: 98.75%
+Fold [4/5] Epoch [14/50] Train Loss: 0.0448, Train Acc: 98.13% | Val Loss: 0.0606, Val Acc: 97.50%
+Fold [4/5] Epoch [15/50] Train Loss: 0.0322, Train Acc: 99.38% | Val Loss: 0.0619, Val Acc: 97.50%
+Fold [4/5] Epoch [16/50] Train Loss: 0.0413, Train Acc: 98.13% | Val Loss: 0.0595, Val Acc: 97.50%
+Fold [4/5] Epoch [17/50] Train Loss: 0.0208, Train Acc: 99.38% | Val Loss: 0.0425, Val Acc: 98.75%
+Fold [4/5] Epoch [18/50] Train Loss: 0.0214, Train Acc: 99.07% | Val Loss: 0.0668, Val Acc: 97.50%
+Fold [4/5] Epoch [19/50] Train Loss: 0.0894, Train Acc: 96.57% | Val Loss: 0.0488, Val Acc: 97.50%
+Fold [4/5] Epoch [20/50] Train Loss: 0.0722, Train Acc: 97.51% | Val Loss: 0.0347, Val Acc: 98.75%
+Fold [4/5] Epoch [21/50] Train Loss: 0.0550, Train Acc: 97.82% | Val Loss: 0.1612, Val Acc: 93.75%
+Fold [4/5] Epoch [22/50] Train Loss: 0.0709, Train Acc: 97.51% | Val Loss: 0.1350, Val Acc: 96.25%
+Fold [4/5] Epoch [23/50] Train Loss: 0.0451, Train Acc: 98.75% | Val Loss: 0.0764, Val Acc: 98.75%
+Fold [4/5]：验证集准确率连续 10 轮未提升，提前停止。
+
+第 4 折最佳验证集准确率: 98.75%
+第 4 折最佳验证集损失: 0.0677
+第 4 折权重已保存: /hanqihui/pythonProject/best_cnn_model_fold_4.pth
+
+============================================================
+第 5/5 折（仅在训练池内；验证折与训练折分组互不重叠）
+============================================================
+本折训练样本数: 321，验证样本数: 80
+Fold [5/5] Epoch [01/50] Train Loss: 1.0723, Train Acc: 52.65% | Val Loss: 0.5966, Val Acc: 86.25%
+Fold [5/5] Epoch [02/50] Train Loss: 0.7005, Train Acc: 73.83% | Val Loss: 0.3513, Val Acc: 90.00%
+Fold [5/5] Epoch [03/50] Train Loss: 0.5059, Train Acc: 83.80% | Val Loss: 0.2715, Val Acc: 93.75%
+Fold [5/5] Epoch [04/50] Train Loss: 0.4194, Train Acc: 88.16% | Val Loss: 0.1796, Val Acc: 93.75%
+Fold [5/5] Epoch [05/50] Train Loss: 0.2729, Train Acc: 89.10% | Val Loss: 0.1621, Val Acc: 95.00%
+Fold [5/5] Epoch [06/50] Train Loss: 0.2427, Train Acc: 90.65% | Val Loss: 0.1041, Val Acc: 96.25%
+Fold [5/5] Epoch [07/50] Train Loss: 0.2115, Train Acc: 91.59% | Val Loss: 0.0572, Val Acc: 98.75%
+Fold [5/5] Epoch [08/50] Train Loss: 0.2031, Train Acc: 93.15% | Val Loss: 0.0647, Val Acc: 98.75%
+Fold [5/5] Epoch [09/50] Train Loss: 0.1283, Train Acc: 94.39% | Val Loss: 0.0386, Val Acc: 98.75%
+Fold [5/5] Epoch [10/50] Train Loss: 0.1212, Train Acc: 95.95% | Val Loss: 0.0838, Val Acc: 97.50%
+Fold [5/5] Epoch [11/50] Train Loss: 0.1860, Train Acc: 93.15% | Val Loss: 0.1059, Val Acc: 96.25%
+Fold [5/5] Epoch [12/50] Train Loss: 0.1280, Train Acc: 95.33% | Val Loss: 0.0773, Val Acc: 97.50%
+Fold [5/5] Epoch [13/50] Train Loss: 0.0797, Train Acc: 98.44% | Val Loss: 0.0422, Val Acc: 98.75%
+Fold [5/5] Epoch [14/50] Train Loss: 0.0865, Train Acc: 96.26% | Val Loss: 0.0419, Val Acc: 98.75%
+Fold [5/5] Epoch [15/50] Train Loss: 0.1130, Train Acc: 96.26% | Val Loss: 0.0743, Val Acc: 97.50%
+Fold [5/5] Epoch [16/50] Train Loss: 0.0834, Train Acc: 96.57% | Val Loss: 0.0656, Val Acc: 96.25%
+Fold [5/5] Epoch [17/50] Train Loss: 0.0646, Train Acc: 98.44% | Val Loss: 0.0449, Val Acc: 98.75%
+Fold [5/5]：验证集准确率连续 10 轮未提升，提前停止。
+
+第 5 折最佳验证集准确率: 98.75%
+第 5 折最佳验证集损失: 0.0572
+第 5 折权重已保存: /hanqihui/pythonProject/best_cnn_model_fold_5.pth
+
+CV 中选定的最佳折: 第 3 折（验证准确率 100.00%），已写入 /hanqihui/pythonProject/best_cnn_model.pth（与后续 load 一致）
+
+============================================================
+训练池上 5 折 StratifiedGroupKFold 汇总
+============================================================
+第 1 折验证集准确率: 93.83%
+第 2 折验证集准确率: 96.25%
+第 3 折验证集准确率: 100.00%
+第 4 折验证集准确率: 98.75%
+第 5 折验证集准确率: 98.75%
+
+平均验证集准确率: 97.52% ± 2.21%
+平均验证集损失: 0.1213 ± 0.0935
+
+训练池 5 折 OOF 汇总混淆矩阵（验证折预测拼接）
+行表示真实类别，列表示预测类别
+
+真实\预测     尖端放电      沿面放电      匝间放电      悬浮放电      
+尖端放电      88        1         0         0         
+沿面放电      1         119       0         0         
+匝间放电      0         5         65        1         
+悬浮放电      0         0         2         119       
+
+已保存: cv_confusion_matrix.csv, cv_results.csv
+
+============================================================
+独立测试集评估（权重来自 CV 最佳折，见 best_cnn_model.pth）
+============================================================
+
+独立测试集 Loss: 0.0500
+独立测试集 Accuracy: 98.02%
+
+独立测试集混淆矩阵
+行表示真实类别，列表示预测类别
+
+真实\预测     尖端放电      沿面放电      /hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 39564 (\N{CJK UNIFIED IDEOGRAPH-9A8C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 35777 (\N{CJK UNIFIED IDEOGRAPH-8BC1}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 20934 (\N{CJK UNIFIED IDEOGRAPH-51C6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 30830 (\N{CJK UNIFIED IDEOGRAPH-786E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 25240 (\N{CJK UNIFIED IDEOGRAPH-6298}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 22343 (\N{CJK UNIFIED IDEOGRAPH-5747}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 23574 (\N{CJK UNIFIED IDEOGRAPH-5C16}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 31471 (\N{CJK UNIFIED IDEOGRAPH-7AEF}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 25918 (\N{CJK UNIFIED IDEOGRAPH-653E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 30005 (\N{CJK UNIFIED IDEOGRAPH-7535}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 27839 (\N{CJK UNIFIED IDEOGRAPH-6CBF}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 38754 (\N{CJK UNIFIED IDEOGRAPH-9762}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 21277 (\N{CJK UNIFIED IDEOGRAPH-531D}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 38388 (\N{CJK UNIFIED IDEOGRAPH-95F4}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 24748 (\N{CJK UNIFIED IDEOGRAPH-60AC}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 28014 (\N{CJK UNIFIED IDEOGRAPH-6D6E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 39044 (\N{CJK UNIFIED IDEOGRAPH-9884}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 27979 (\N{CJK UNIFIED IDEOGRAPH-6D4B}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 30495 (\N{CJK UNIFIED IDEOGRAPH-771F}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 23454 (\N{CJK UNIFIED IDEOGRAPH-5B9E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 35757 (\N{CJK UNIFIED IDEOGRAPH-8BAD}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 32451 (\N{CJK UNIFIED IDEOGRAPH-7EC3}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 27744 (\N{CJK UNIFIED IDEOGRAPH-6C60}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 28151 (\N{CJK UNIFIED IDEOGRAPH-6DF7}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 28102 (\N{CJK UNIFIED IDEOGRAPH-6DC6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 30697 (\N{CJK UNIFIED IDEOGRAPH-77E9}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 38453 (\N{CJK UNIFIED IDEOGRAPH-9635}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 65288 (\N{FULLWIDTH LEFT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 25340 (\N{CJK UNIFIED IDEOGRAPH-62FC}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 25509 (\N{CJK UNIFIED IDEOGRAPH-63A5}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 65289 (\N{FULLWIDTH RIGHT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 30041 (\N{CJK UNIFIED IDEOGRAPH-7559}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 35797 (\N{CJK UNIFIED IDEOGRAPH-8BD5}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 38598 (\N{CJK UNIFIED IDEOGRAPH-96C6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 27719 (\N{CJK UNIFIED IDEOGRAPH-6C47}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:409: UserWarning: Glyph 24635 (\N{CJK UNIFIED IDEOGRAPH-603B}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 39564 (\N{CJK UNIFIED IDEOGRAPH-9A8C}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 35777 (\N{CJK UNIFIED IDEOGRAPH-8BC1}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 20934 (\N{CJK UNIFIED IDEOGRAPH-51C6}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 30830 (\N{CJK UNIFIED IDEOGRAPH-786E}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 25240 (\N{CJK UNIFIED IDEOGRAPH-6298}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 22343 (\N{CJK UNIFIED IDEOGRAPH-5747}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 23574 (\N{CJK UNIFIED IDEOGRAPH-5C16}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 31471 (\N{CJK UNIFIED IDEOGRAPH-7AEF}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 25918 (\N{CJK UNIFIED IDEOGRAPH-653E}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 30005 (\N{CJK UNIFIED IDEOGRAPH-7535}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 27839 (\N{CJK UNIFIED IDEOGRAPH-6CBF}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 38754 (\N{CJK UNIFIED IDEOGRAPH-9762}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 21277 (\N{CJK UNIFIED IDEOGRAPH-531D}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 38388 (\N{CJK UNIFIED IDEOGRAPH-95F4}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 24748 (\N{CJK UNIFIED IDEOGRAPH-60AC}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 28014 (\N{CJK UNIFIED IDEOGRAPH-6D6E}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 30495 (\N{CJK UNIFIED IDEOGRAPH-771F}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 23454 (\N{CJK UNIFIED IDEOGRAPH-5B9E}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 35757 (\N{CJK UNIFIED IDEOGRAPH-8BAD}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 32451 (\N{CJK UNIFIED IDEOGRAPH-7EC3}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 27744 (\N{CJK UNIFIED IDEOGRAPH-6C60}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 28151 (\N{CJK UNIFIED IDEOGRAPH-6DF7}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 28102 (\N{CJK UNIFIED IDEOGRAPH-6DC6}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 30697 (\N{CJK UNIFIED IDEOGRAPH-77E9}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 38453 (\N{CJK UNIFIED IDEOGRAPH-9635}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 65288 (\N{FULLWIDTH LEFT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 25340 (\N{CJK UNIFIED IDEOGRAPH-62FC}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 25509 (\N{CJK UNIFIED IDEOGRAPH-63A5}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 65289 (\N{FULLWIDTH RIGHT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 39044 (\N{CJK UNIFIED IDEOGRAPH-9884}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 27979 (\N{CJK UNIFIED IDEOGRAPH-6D4B}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 30041 (\N{CJK UNIFIED IDEOGRAPH-7559}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 20986 (\N{CJK UNIFIED IDEOGRAPH-51FA}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 35797 (\N{CJK UNIFIED IDEOGRAPH-8BD5}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 38598 (\N{CJK UNIFIED IDEOGRAPH-96C6}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 27719 (\N{CJK UNIFIED IDEOGRAPH-6C47}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+/hanqihui/pythonProject/cnn.py:411: UserWarning: Glyph 24635 (\N{CJK UNIFIED IDEOGRAPH-603B}) missing from font(s) DejaVu Sans.
+  fig.savefig(path, dpi=200, bbox_inches="tight")
+匝间放电      悬浮放电      
+尖端放电      22        0         0         0         
+沿面放电      0         29        1         0         
+匝间放电      0         1         17        0         
+悬浮放电      0         0         0         31        
+已保存: confusion_matrix_test_holdout.csv
+已写入 JSON: /hanqihui/pythonProject/cnn_run_record_phase1_cv_best.json
+已保存 Phase1 汇总图: /hanqihui/pythonProject/phase1_summary.png
+
+已按 --phase1-only 结束，未运行 Phase2。
